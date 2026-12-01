@@ -1,0 +1,30 @@
+# =============================================================================
+# TariffFlow AI Engine v4 (aiml_capstone-ai_v4) - Python Dependencies
+# Python 3.11 - 3.13 | Install via: pip install -r requirements.txt
+# =============================================================================
+
+# --- Core FastAPI Server ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.6
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+requests>=2.32.3
+httpx>=0.27.2
+
+# --- Vector Database Client & BGE-M3 Embeddings ---
+# Pinned to match the persisted ChromaDB v0.80 SQLite schema
+chromadb==1.5.9
+numpy>=1.26.0
+onnxruntime>=1.19.0
+tokenizers>=0.20.0
+huggingface-hub>=0.26.0
+sentence-transformers>=3.3.1
+
+# --- Gemini LLM, Multimodal Document Parsing & Live Web Search ---
+google-genai>=1.0.0
+pypdf>=5.0.0
+pillow>=10.4.0
+ddgs>=7.0.0
+
+# --- Automated Testing ---
+pytest>=8.3.3

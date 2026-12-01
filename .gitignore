@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.local
+*.pyc
+.DS_Store
+
+/data/chroma_db_large
+
+/content/chapters/
+/content/db/
